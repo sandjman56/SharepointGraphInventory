@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node.js
+node_modules/
+node/node_modules/
+frontend/ui/node_modules/
+frontend/ui/dist/
+
+# Logs
+*.log
+logs/
+
+# Environment & secrets
+.env
+.env.*
+config_local.json
+
+# Config files with credentials/local paths (tenant_id, client_id, local paths)
+backend/config.json
+config.json
+
+# Generated output
+backend/output.xlsx
+*.xlsx
+
+# Node binary (large, install locally)
+node/*.exe
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.pyc
+*.pycache

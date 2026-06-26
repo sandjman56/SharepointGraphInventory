@@ -1,0 +1,2 @@
+automate the base directory tracking using an arcadis VM or other
+as part of the automate process, email is sent to relevant people with the diffs
